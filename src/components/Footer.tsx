@@ -11,12 +11,12 @@ const Footer = () => {
     },
     {
       icon: Linkedin,
-      href: "https://linkedin.com/in/thinushanth",
+      href: "https://www.linkedin.com/in/thinushanth-chandrabalan-b08b7532a",
       label: "LinkedIn"
     },
     {
       icon: Mail,
-      href: "mailto:thinushanth@email.com",
+      href: "mailto:chandrabalanthinusanth@gmail.com",
       label: "Email"
     }
   ];
@@ -65,9 +65,9 @@ const Footer = () => {
             <div className="space-y-4">
               <h4 className="font-semibold text-hero-text">Get In Touch</h4>
               <div className="space-y-2 text-sm text-muted-foreground">
-                <p>📧 thinushanth@email.com</p>
-                <p>📱 +94 77 123 4567</p>
-                <p>📍 Sabaragamuwa, Sri Lanka</p>
+                <p>📧 chandrabalanthinusanth@gmail.com</p>
+                <p>📱 +94 72 313 8372</p>
+                <p>📍 Glenugie, Upcot</p>
               </div>
               <div className="flex gap-3 pt-2">
                 {socialLinks.map((social, index) => (
@@ -86,17 +86,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Bottom Section */}
-          <div className="border-t border-border pt-8">
-            <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-              <p className="text-muted-foreground text-sm flex items-center gap-1">
-                © {currentYear} Made with <Heart className="h-4 w-4 text-red-500" /> by Thinushanth Chandarabalan
-              </p>
-              <p className="text-muted-foreground text-sm">
-                Built with React, TypeScript & Tailwind CSS
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </footer>

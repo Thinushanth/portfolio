@@ -73,7 +73,7 @@ const ServicesSection = () => {
                   
                   <Button 
                     variant="outline" 
-                    className="w-full border-hero-accent/30 text-hero-accent hover:bg-hero-accent hover:text-white group"
+                    className="w-full border-hero-accent/30 text-hero-accent hover:bg-black hover:text-white group"
                     onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
                   >
                     Get Started

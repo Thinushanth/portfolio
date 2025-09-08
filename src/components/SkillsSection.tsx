@@ -111,7 +111,7 @@ const SkillsSection = () => {
               {techStack.map((tech, index) => (
                 <div
                   key={index}
-                  className="px-4 py-2 bg-white rounded-full border border-hero-accent/20 text-hero-accent hover:bg-hero-accent hover:text-white transition-all duration-300 cursor-default"
+                  className="px-4 py-2 bg-white rounded-full border border-hero-accent/20 text-hero-accent hover:bg-black hover:text-white transition-all duration-300 cursor-default"
                 >
                   {tech}
                 </div>

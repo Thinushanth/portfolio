@@ -96,14 +96,16 @@ const PortfolioSection = () => {
                       </div>
                       
                       <div className="flex gap-3 pt-4">
+                        <a href="https://github.com/Thinushanth/Web_Designing_Project" target="_">
                         <Button 
                           variant="outline" 
                           size="sm"
-                          className="border-hero-accent text-hero-accent hover:bg-hero-accent hover:text-white"
+                          className="border-hero-accent text-hero-accent hover:bg-black hover:text-white"
                         >
                           <ExternalLink className="h-4 w-4 mr-2" />
                           View Details
                         </Button>
+                        </a>
                       </div>
                     </CardContent>
                   </div>

@@ -28,21 +28,21 @@ const ContactSection = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "thinushanth@email.com",
-      href: "mailto:thinushanth@email.com",
+      value: "chandrabalanthinusanth@gmail.com",
+      href: "mailto:chandrabalanthinusanth@gmail.com",
       color: "from-gradient-start to-gradient-middle"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+94 77 123 4567",
-      href: "tel:+94771234567",
+      value: "+94 72 313 8372",
+      href: "tel:+94723138372",
       color: "from-gradient-middle to-gradient-end"
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "Sabaragamuwa, Sri Lanka",
+      value: "Glenugie Estate, Upcot",
       href: "#",
       color: "from-gradient-end to-gradient-start"
     }
@@ -58,7 +58,7 @@ const ContactSection = () => {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com/in/thinushanth",
+      href: "https://www.linkedin.com/in/thinushanth-chandrabalan-b08b7532a",
       color: "hover:bg-blue-600"
     }
   ];
@@ -100,6 +100,7 @@ const ContactSection = () => {
                           <p className="text-sm text-muted-foreground">{info.label}</p>
                           <a 
                             href={info.href}
+                            target="_"
                             className="font-semibold text-hero-text hover:text-hero-accent transition-colors"
                           >
                             {info.value}
