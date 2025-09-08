@@ -85,7 +85,7 @@ const HeroSection = () => {
               
               <div className="relative w-96 h-96 rounded-3xl overflow-hidden bg-surface-primary border border-border shadow-lg">
                 <img
-                  src={profilePicture}
+                  src="https://i.postimg.cc/0QFQrg1d/Thinushanth-Portfolio-2.jpg"
                   alt="Thinushanth Chandarabalan"
                   className="w-full h-full object-cover"
                 />
